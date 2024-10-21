@@ -1,3 +1,5 @@
+## Documentation
+
 - [Home](home)
 - **Setup**
   - [Installation Guide](setup/installation-guide)
